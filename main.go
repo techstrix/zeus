@@ -34,7 +34,7 @@ func main() {
 
 		})
 
-		fmt.Print("-> ", strings.Join(stages_list, ","))
+		fmt.Print(strings.Join(stages_list, ","))
 		break
 	}
 
